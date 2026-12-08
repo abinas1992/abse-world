@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="petals"></canvas>
+
+  <!-- ===== Envelope intro ===== -->
+  <div id="intro">
+    <div class="envelope" id="envelope">
+      <div class="env-back"></div>
+      <div class="env-letter"><span class="script">I love you</span></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal">❤</div>
+    </div>
+    <p class="intro-text" id="envelopeText"></p>
+    <p class="intro-hint">tap the envelope</p>
+  </div>
+
+  <button id="musicBtn" class="music-btn hidden" aria-label="Toggle music">♫</button>
+  <audio id="bgMusic" loop></audio>
+
+  <main id="site" class="hidden">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <p class="eyebrow" id="ordinal"></p>
+      <h1 class="script" id="heroTitle"></h1>
+      <p class="typed"><span id="typed"></span><span class="caret">|</span></p>
+
+      <div class="counter">
+        <p class="counter-label">Together for</p>
+        <div class="counter-grid">
+          <div><span id="cYears">0</span><small>years</small></div>
+          <div><span id="cDays">0</span><small>days</small></div>
+          <div><span id="cHours">0</span><small>hours</small></div>
+          <div><span id="cMins">0</span><small>minutes</small></div>
+          <div><span id="cSecs">0</span><small>seconds</small></div>
+        </div>
+      </div>
+      <a href="#story" class="scroll-down">scroll<br />↓</a>
+    </section>
+
+    <!-- ===== Timeline ===== -->
+    <section id="story" class="section">
+      <h2 class="script">Our Story</h2>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section class="section">
+      <h2 class="script">Our Memories</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- ===== Quotes ===== -->
+    <section class="section quotes-section">
+      <div class="quote-box reveal">
+        <span class="quote-mark">“</span>
+        <p id="quoteText"></p>
+        <p id="quoteAuthor" class="quote-author"></p>
+        <div class="quote-dots" id="quoteDots"></div>
+      </div>
+    </section>
+
+    <!-- ===== Reasons ===== -->
+    <section class="section">
+      <h2 class="script">Reasons I Love You</h2>
+      <p class="sub">tap a card</p>
+      <div class="reasons" id="reasons"></div>
+    </section>
+
+    <!-- ===== Letter ===== -->
+    <section class="section">
+      <h2 class="script">A Letter For You</h2>
+      <div class="letter reveal" id="letterBox"><pre id="letter"></pre></div>
+    </section>
+
+    <!-- ===== Final ===== -->
+    <section class="section final">
+      <div class="big-heart">❤</div>
+      <h2 class="script" id="finalQ"></h2>
+      <div class="final-btns">
+        <button id="yesBtn" class="btn yes"></button>
+        <button id="noBtn" class="btn no"></button>
+      </div>
+      <p id="finalMsg" class="final-msg"></p>
+    </section>
+
+    <footer>made with ❤ by <span id="footerName"></span></footer>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" aria-label="Previous">‹</button>
+    <figure><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-nav lb-next" aria-label="Next">›</button>
+  </div>
+
+  <canvas id="confetti"></canvas>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
